@@ -2,7 +2,6 @@
 
 A lightweight, responsive web app that generates a 7-week learning roadmap for any skill using a generative AI model (Gemini). Features streak tracking, daily micro-tasks, theme toggle, and local-storage persistence — ready to drop into a portfolio or host on GitHub Pages.
 
-<p align="center"> <img src="screenshots/preview.png" alt="App preview" width="420"> </p>
 🔑 Key Features
 
 ✍️ Generate a 7-week, Markdown-formatted learning plan for any topic
